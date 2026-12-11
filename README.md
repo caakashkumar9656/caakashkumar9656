@@ -1,57 +1,32 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,20:172554,45:4C1D95,70:7C3AED,100:22D3EE&height=280&section=header&text=AKASH%20KUMAR&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=DATA%20SCIENCE%20%20%E2%80%A2%20%20AUTOMATION%20%20%E2%80%A2%20%20WEB%20DEVELOPMENT&descAlignY=59&descSize=17&animation=twinkling" alt="Animated blue and violet gradient header with Akash Kumar's name" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090B1A,20:1E1B4B,45:5B21B6,70:2563EB,100:06B6D4&height=260&section=header&text=CA%20AKASH%20KUMAR&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=DATA%20SCIENCE%20%7C%20TELEGRAM%20BOTS%20%7C%20WEB%20DEVELOPMENT&descAlignY=60&descSize=16&animation=twinkling" alt="Animated purple and blue gradient banner reading CA AKASH KUMAR" />
 
-<br/>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=1800&pause=500&color=67E8F9&center=true&vCenter=true&width=820&height=55&lines=I+turn+ideas+into+working+projects+%E2%9C%A8;Python+%7C+MySQL+%7C+Excel+%7C+Power+BI;Telegram+Bots+%26+Useful+Automation+%F0%9F%A4%96;Data+Science+Student+from+Kochi%2C+India+%F0%9F%8C%8F" alt="Animated lines about Akash's work and interests" />
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2200&pause=700&color=67E8F9&center=true&vCenter=true&width=780&height=55&lines=Data+Science+Student+from+Kochi%2C+India;Python+%7C+MySQL+%7C+Excel+%7C+Power+BI;Building+Telegram+Bots+and+Useful+Tools;Learning+and+Building+One+Project+at+a+Time" alt="Animated introduction" />
 </a>
 
-<br/><br/>
+<br/>
 
 <a href="https://github.com/caakashkumar9656">
-  <img src="https://img.shields.io/badge/Explore%20my%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-View%20my%20projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="View my GitHub projects" />
 </a>
-<img src="https://img.shields.io/badge/KOCHI%2C%20INDIA-312E81?style=for-the-badge&logo=googlemaps&logoColor=67E8F9" alt="Kochi, India" />
+<img src="https://img.shields.io/badge/Location-Kochi%2C%20Kerala%2C%20India-4F46E5?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Kochi, Kerala, India" />
 
 </div>
 
-<br/>
+---
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:7C3AED,100:1E3A8A&height=4&section=header" width="90%" alt="" />
-</div>
+## 👋 About Me
 
-## `01` &nbsp; A little about me
+Hi, I'm **CA Akash Kumar**, a data science student from **Kochi, Kerala, India**. I enjoy exploring data, building Telegram bots, and creating web projects.
 
-<table>
-<tr>
-<td width="58%" valign="top">
+- 📊 Working with **Python, MySQL, Excel, and Power BI**
+- 🤖 Building **Telegram bots and automation tools**
+- 🌐 Exploring **web development**
+- 💡 Learning through hands-on projects
 
-### Hi, I'm **CA Akash Kumar** 👋
-
-I'm a data science student from **Kochi, Kerala, India**. I like working with data, making Telegram tools, and building web projects.
-
-I’m currently focused on growing my skills through hands-on projects and learning how to make useful ideas work in practice.
-
-</td>
-<td width="42%" valign="top">
-
-```text
-STUDYING    Data Science
-BUILDING    Telegram Bots
-EXPLORING   Web Development
-TOOLS       Python · MySQL
-            Excel · Power BI
-LOCATION    Kochi, India
-```
-
-</td>
-</tr>
-</table>
-
-## `02` &nbsp; Technologies I use
+## 🧰 Skills & Tools
 
 <div align="center">
 
@@ -59,64 +34,47 @@ LOCATION    Kochi, India
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/EXCEL-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
-<img src="https://img.shields.io/badge/POWER%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=111827" alt="Power BI" />
-<img src="https://img.shields.io/badge/TELEGRAM%20BOTS-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram bots" />
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" />
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+<img src="https://img.shields.io/badge/Telegram%20Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram bots" />
 
 </div>
 
-## `03` &nbsp; Things I've built
+## 🚀 Projects
+
+| Project | Description |
+|---|---|
+| [💜 Maya Bot](https://github.com/caakashkumar9656/maya-bot) | Python Telegram group management bot with moderation, filters, welcome messages, and more. |
+| [🇮🇳 India Census 2011 Dashboard](https://github.com/caakashkumar9656/India-population-census-2011-) | Excel dashboard exploring population and household data across Indian states and districts. |
+| [⚡ Tele Userbot](https://github.com/caakashkumar9656/tele-userbot) | Telegram userbot project for automation and media management. |
+| [🧰 TG All-In-One Tool](https://github.com/caakashkumar9656/TG-All-In-One-Tool) | Telegram tools for scraping, adding, forwarding, and copying. |
+| [🔎 Telegram Scraper](https://github.com/caakashkumar9656/TelegramScraper.py) | Python scripts for scraping Telegram users. |
+| [🎮 Game Website](https://github.com/caakashkumar9656/game-website) | Web development project for a game website. |
+
+## 📊 GitHub Metrics
+
+When the workflow has successfully generated `metrics.svg`, this section will display your contribution calendar and language activity.
 
 <div align="center">
 
-<a href="https://github.com/caakashkumar9656/maya-bot">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=caakashkumar9656&repo=maya-bot&theme=transparent&hide_border=true&title_color=67E8F9&icon_color=A78BFA&text_color=C7D2FE&bg_color=020617" width="48%" alt="Maya Bot repository card" />
-</a>
-<a href="https://github.com/caakashkumar9656/India-population-census-2011-">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=caakashkumar9656&repo=India-population-census-2011-&theme=transparent&hide_border=true&title_color=67E8F9&icon_color=A78BFA&text_color=C7D2FE&bg_color=020617" width="48%" alt="India Census dashboard repository card" />
-</a>
-
-<a href="https://github.com/caakashkumar9656/tele-userbot">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=caakashkumar9656&repo=tele-userbot&theme=transparent&hide_border=true&title_color=67E8F9&icon_color=A78BFA&text_color=C7D2FE&bg_color=020617" width="48%" alt="Tele Userbot repository card" />
-</a>
-<a href="https://github.com/caakashkumar9656/TG-All-In-One-Tool">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=caakashkumar9656&repo=TG-All-In-One-Tool&theme=transparent&hide_border=true&title_color=67E8F9&icon_color=A78BFA&text_color=C7D2FE&bg_color=020617" width="48%" alt="TG All-In-One Tool repository card" />
-</a>
+<img src="./metrics.svg" width="100%" alt="GitHub metrics generated by Lowlighter Metrics" />
 
 </div>
 
-<details>
-<summary><b>More projects</b></summary>
-
-<br/>
-
-- [Telegram Scraper](https://github.com/caakashkumar9656/TelegramScraper.py) — Python scripts for scraping Telegram users.
-- [Game Website](https://github.com/caakashkumar9656/game-website) — A web development project for a game website.
-
-</details>
-
-## `04` &nbsp; My GitHub in motion
-
-<div align="center">
-
-<img src="./metrics.svg" width="100%" alt="GitHub contribution calendar and language activity generated by Lowlighter Metrics" />
-
-</div>
-
-## `05` &nbsp; Find me
+## 🤝 Connect
 
 <div align="center">
 
 <a href="https://github.com/caakashkumar9656">
-  <img src="https://img.shields.io/badge/GitHub-Follow%20my%20projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visit Akash's GitHub profile" />
+  <img src="https://img.shields.io/badge/GitHub-caakashkumar9656-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile: caakashkumar9656" />
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2300&pause=700&color=67E8F9&center=true&vCenter=true&width=600&height=35&lines=Thanks+for+stopping+by+%F0%9F%91%8B;Keep+learning.+Keep+building.+%E2%9C%A8" alt="Animated thank-you message" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2500&pause=800&color=A78BFA&center=true&vCenter=true&width=600&height=35&lines=Thanks+for+visiting+my+profile!;Keep+learning+and+building+%E2%9C%A8" alt="Animated thank-you message" />
 
-<br/>
+<br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,30:2563EB,65:4C1D95,100:020617&height=190&section=footer&animation=twinkling" alt="Animated cyan, blue, and violet gradient footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,30:2563EB,65:5B21B6,100:090B1A&height=150&section=footer&animation=twinkling" alt="Animated blue and purple gradient footer" />
 
 </div>
